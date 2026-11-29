@@ -1,36 +1,36 @@
 {
-  "updated": "2026-11-29T07:28:41+00:00",
+  "updated": "2026-11-29T20:31:36+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "hQ9W6pBK_Es",
+      "title": "Enshrouded : une base confortable dès le début, puis le Projet Château, épisode 3 (live FR)",
+      "published": "2026-11-29T15:25:55+00:00"
+    },
+    {
+      "id": "q6mG4eEvjmM",
+      "title": "Enshrouded : construire un château médiéval, épisode 4, toits et créneaux (live FR)",
+      "published": "2026-11-29T15:25:22+00:00"
+    },
+    {
+      "id": "X1ljEUQawlw",
+      "title": "[FR] Warframe · Préparer Tau, jour 3 : nouvelle Warframe et rang de maîtrise",
+      "published": "2026-11-29T15:23:59+00:00"
+    },
+    {
+      "id": "Z6hV_CBd86Y",
+      "title": "Warframe : obtenir et monter ses mods avant Tau (live FR)",
+      "published": "2026-11-29T15:22:35+00:00"
+    },
+    {
+      "id": "yv7mSdjQT9Y",
+      "title": "Warframe : se préparer pour Tau avant le 9 décembre (live FR)",
+      "published": "2026-11-29T15:21:05+00:00"
+    },
     {
       "id": "TG7ASiAUlzY",
       "title": "Warframe Tau : finissez ces 2 quêtes avant le 9 décembre #shorts",
       "published": "2026-11-28T18:00:15+00:00"
-    },
-    {
-      "id": "iNH8Wm16lrs",
-      "title": "Warframe Tau : 3 étapes pour être prêt le 9 décembre",
-      "published": "2026-11-28T17:00:15+00:00"
-    },
-    {
-      "id": "FW3CmQrYGi4",
-      "title": "Warframe Tau : on regarde le Devstream 199 ensemble (live FR)",
-      "published": "2026-11-27T22:42:37+00:00"
-    },
-    {
-      "id": "R_7vrWv5t6A",
-      "title": "Warframe : ce mod double les dégâts de votre fusil (Dentelure) #shorts",
-      "published": "2026-11-27T18:00:01+00:00"
-    },
-    {
-      "id": "uGqHVxAQurc",
-      "title": "Warframe : Le guide pour comprendre les Mods !",
-      "published": "2026-11-27T17:00:38+00:00"
-    },
-    {
-      "id": "MIbM6JhDbwk",
-      "title": "Warframe : farmer des crédits et de l'Endo avant Tau (live FR)",
-      "published": "2026-11-27T14:56:09+00:00"
     }
   ]
 }
