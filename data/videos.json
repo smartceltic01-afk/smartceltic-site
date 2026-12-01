@@ -1,7 +1,27 @@
 {
-  "updated": "2026-11-30T08:24:48+00:00",
+  "updated": "2026-12-01T02:05:14+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "yv7mSdjQT9Y",
+      "title": "Warframe : se préparer pour Tau avant le 9 décembre (live FR)",
+      "published": "2026-11-30T22:38:04+00:00"
+    },
+    {
+      "id": "_ucipuY1F34",
+      "title": "Path of Exile 2 1.0 : votre build peut ne plus marcher le 11 décembre #shorts",
+      "published": "2026-11-30T18:00:34+00:00"
+    },
+    {
+      "id": "9u-sEmYiLho",
+      "title": "Path of Exile 2 : Ce qui change avec la 1.0",
+      "published": "2026-11-30T17:00:15+00:00"
+    },
+    {
+      "id": "nrmkLJaSVqM",
+      "title": "Sur Enshrouded, oui, des personnes ont une âme d'architecte.😊  #Shorts",
+      "published": "2026-11-30T10:24:55+00:00"
+    },
     {
       "id": "hQ9W6pBK_Es",
       "title": "Enshrouded : une base confortable dès le début, puis le Projet Château, épisode 3 (live FR)",
@@ -11,26 +31,6 @@
       "id": "q6mG4eEvjmM",
       "title": "Enshrouded : construire un château médiéval, épisode 4, toits et créneaux (live FR)",
       "published": "2026-11-29T15:25:22+00:00"
-    },
-    {
-      "id": "X1ljEUQawlw",
-      "title": "[FR] Warframe · Préparer Tau, jour 3 : nouvelle Warframe et rang de maîtrise",
-      "published": "2026-11-29T15:23:59+00:00"
-    },
-    {
-      "id": "Z6hV_CBd86Y",
-      "title": "Warframe : obtenir et monter ses mods avant Tau (live FR)",
-      "published": "2026-11-29T15:22:35+00:00"
-    },
-    {
-      "id": "yv7mSdjQT9Y",
-      "title": "Warframe : se préparer pour Tau avant le 9 décembre (live FR)",
-      "published": "2026-11-29T15:21:05+00:00"
-    },
-    {
-      "id": "TG7ASiAUlzY",
-      "title": "Warframe Tau : finissez ces 2 quêtes avant le 9 décembre #shorts",
-      "published": "2026-11-28T18:00:15+00:00"
     }
   ]
 }
