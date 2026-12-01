@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warframe : le guide pour comprendre les Mods, guide, Smartceltic</title>
+<meta name="description" content="Guide Warframe débutant : capacité, drain et polarités, les premiers mods à poser sur la Warframe et l'arme, l'ordre des éléments, l'Endo et les crédits, le Réacteur et le Catalyseur Orokin.">
+<meta name="keywords" content="warframe mods, warframe modding, warframe guide débutant, warframe fr, dentelure warframe, capacité drain polarité, réacteur orokin, catalyseur orokin, endo warframe, quête le professeur">
+<meta property="og:title" content="Warframe : le guide pour comprendre les Mods">
+<meta property="og:description" content="Capacité, polarités, premiers mods et Endo : les bases du modding. 🍀">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://smartceltic.fr/guides/warframe-guide-comprendre-les-mods.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Oswald:wght@400;500&family=Alegreya+Sans:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.guide-video { margin: 1.5rem 0 2.5rem; }
+.guide-video__frame { position: relative; width: 100%; aspect-ratio: 16/9; border: 1px solid var(--or-sombre); border-radius: 4px; overflow: hidden; background: #000; }
+.guide-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.guide-video__cta { margin-top: .8rem; text-align: center; }
+.methode { margin: 2.4rem 0; padding-top: 1.6rem; border-top: 1px solid rgba(138,106,69,.25); }
+.methode__num { font-family: var(--label); font-size: .8rem; letter-spacing: .2em; text-transform: uppercase; color: var(--or); }
+.methode h2 { font-family: var(--display); font-size: clamp(1.25rem, 3vw, 1.6rem); margin: .3rem 0 .9rem; }
+.danger { margin: 1.2rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--rouge); background: rgba(200,16,46,.08); border-radius: 0 4px 4px 0; }
+.danger p { margin: 0; }
+.danger strong { color: var(--rouge); }
+.astuce { margin: 1.2rem 0; padding: 1rem 1.2rem; border-left: 3px solid var(--or); background: rgba(212,165,116,.06); border-radius: 0 4px 4px 0; }
+.astuce p { margin: 0; }
+.astuce strong { color: var(--or); }
+.sommaire { margin: 1.5rem 0 2rem; padding: 1.1rem 1.3rem; background: var(--pierre); border-radius: 4px; }
+.sommaire p { font-family: var(--label); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--brume); margin: 0 0 .6rem; }
+.sommaire ol { margin: 0; padding-left: 1.3rem; }
+.sommaire li { margin: .3rem 0; }
+.sommaire a { color: var(--parchemin); text-decoration: none; }
+.sommaire a:hover { color: var(--or); }
+</style>
+</head>
+<body data-racine="../">
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="nav__inner">
+    <a class="nav__brand" href="../"><span class="tri" aria-hidden="true"></span>SMARTCELTIC</a>
+    <div class="nav__links">
+      <a href="../#videos">Vidéos</a>
+      <a href="../#guides">Guides</a>
+      <a href="../news/">Actu RPG</a>
+      <a href="../quiz/quel-joueur-rpg.html">Quiz</a>
+      <a href="../#soutenir">Soutenir</a>
+    </div>
+    <a class="live" id="live-nav" href="https://www.twitch.tv/smartceltic" target="_blank" rel="noopener">
+      <span class="live__dot" aria-hidden="true"></span><span class="live__txt">Twitch</span>
+    </a>
+  </div>
+</nav>
+
+<main class="article">
+  <a class="retour" href="../#guides"><span class="tri" aria-hidden="true"></span>Tous les guides</a>
+
+  <div class="article__meta">
+    <span class="statut statut--confirme"><span class="tri tri--confirme" aria-hidden="true"></span>Guide</span>
+    <time datetime="2026-12-01">1er décembre 2026</time>
+  </div>
+
+  <h1>Warframe : le guide pour comprendre les Mods</h1>
+  <span class="article__game">Warframe</span>
+
+  <div class="guide-video">
+    <div class="guide-video__frame">
+      <iframe src="https://www.youtube.com/embed/uGqHVxAQurc" title="Warframe : le guide pour comprendre les Mods, Smartceltic" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <div class="guide-video__cta">
+      <a class="btn btn--rouge" href="https://youtu.be/uGqHVxAQurc" target="_blank" rel="noopener">▶ Voir sur YouTube</a>
+    </div>
+  </div>
+
+  <div class="article__body">
+    <p>Même Warframe, même arme, même mission. Sans aucun mod, je fonds dès que trois ennemis me tirent dessus, et il me faut un chargeur entier pour en coucher un seul. Avec quatre mods que le jeu donne au début, tout change, sans changer de Warframe ni rien acheter. Si votre Warframe meurt vite et que votre arme ne tue rien, le souci vient sûrement de là. Voici comment marchent les mods, lesquels poser en premier, et comment les monter sans vider votre stock de crédits.</p>
+
+    <div class="sommaire">
+      <p>Au programme</p>
+      <ol>
+        <li><a href="#m1">Capacité, drain et polarité</a></li>
+        <li><a href="#m2">Faire tenir plus de mods</a></li>
+        <li><a href="#m3">La quête Le Professeur</a></li>
+        <li><a href="#m4">La survie d'abord, les pouvoirs ensuite</a></li>
+        <li><a href="#m5">Dentelure, puis les éléments</a></li>
+        <li><a href="#m6">La même logique</a></li>
+        <li><a href="#m7">Endo et crédits</a></li>
+        <li><a href="#m8">Quand les utiliser</a></li>
+      </ol>
+    </div>
+
+    <div class="methode" id="m1">
+      <span class="methode__num">Les règles</span>
+      <h2>Capacité, drain et polarité</h2>
+      <p>Un mod est une carte que vous posez sur votre Warframe ou votre arme, dans l'Arsenal, avec le bouton Amélioration. Chaque mod coûte des points, son <strong>drain</strong> (le petit chiffre en haut à droite de la carte), et chaque objet a un budget de points, sa <strong>capacité</strong>. Vous ne pouvez pas poser plus de points que votre capacité, même s'il vous reste des emplacements vides.</p>
+      <p>La capacité suit le rang de l'objet. Une Warframe ou une arme monte du rang 0 au rang 30 à force de jouer avec, et au rang 30 vous avez en général 30 points à dépenser.</p>
+      <div class="astuce">
+        <p><strong>Ce qu'ont changé les règles récentes :</strong> un objet neuf ne démarre plus à zéro. Il a au moins 15 points, plus un point tous les deux rangs de maîtrise. Au rang de maîtrise 12, mon Aklex tout neuf au rang 0 a déjà 21 points.</p>
+      </div>
+      <p>Un mod coûte plus cher quand vous le montez : Dentelure coûte 4 points au rang 0 et 14 points au rang 10.</p>
+    </div>
+
+    <div class="methode" id="m2">
+      <span class="methode__num">Les polarités</span>
+      <h2>Faire tenir plus de mods</h2>
+      <p>Certains emplacements portent un symbole, la polarité.</p>
+      <ul>
+        <li><strong>Même symbole que le mod :</strong> le mod coûte moitié moins, arrondi au supérieur. Ma Dentelure au rang 6 coûte 10 points, et 5 dans un emplacement de même polarité.</li>
+        <li><strong>Symboles différents :</strong> le mod coûte 25 % de plus.</li>
+        <li><strong>Emplacement sans symbole :</strong> rien ne change.</li>
+      </ul>
+      <p>Les mods d'aura sur la Warframe et les mods de posture sur l'arme de mêlée marchent à l'envers : ils ajoutent de la capacité au lieu d'en prendre. Si l'emplacement d'aura porte la même polarité que le mod d'aura, ce bonus est doublé.</p>
+      <p>Une Warframe a huit emplacements, plus un emplacement d'aura et un emplacement Exilus, qui se débloque avec un adaptateur Exilus. Les armes ont aussi huit emplacements et un Exilus, et l'arme de mêlée a en plus son emplacement de posture.</p>
+    </div>
+
+    <div class="methode" id="m3">
+      <span class="methode__num">Pour démarrer</span>
+      <h2>La quête Le Professeur</h2>
+      <p>Une fois Le Trophée de Vor terminé, la quête <strong>Le Professeur</strong> apparaît dans le Codex de votre vaisseau. Teshin vous y apprend les bases des mods. Pendant la quête, vous récupérez Vitalité, Porte-tempête et Balle cryogénique. À la fin, il vous envoie un paquet avec Dentelure, Nuée de dards, Point de pression, Furie, Charge de chaleur, Continuité, Équilibre et Redirection, ainsi que 500 Endo et 30 000 crédits.</p>
+      <p>Si vous ne l'avez pas encore faite, commencez par là.</p>
+    </div>
+
+    <div class="methode" id="m4">
+      <span class="methode__num">Sur la Warframe</span>
+      <h2>La survie d'abord, les pouvoirs ensuite</h2>
+      <ul>
+        <li><strong>Vitalité :</strong> jusqu'à +100 % de santé au rang maximum.</li>
+        <li><strong>Redirection :</strong> jusqu'à +100 % de bouclier.</li>
+        <li><strong>Fibre d'acier :</strong> jusqu'à +100 % d'armure. L'armure ne protège que la santé, pas les boucliers : ce mod rend surtout service sur les Warframe qui ont déjà beaucoup d'armure.</li>
+      </ul>
+      <p>Une fois que vous tenez debout, pensez à vos pouvoirs : Intensité pour leur puissance, Continuité pour leur durée et Flux pour votre réserve d'énergie. Flux et Intensité vous sont donnés quand vous terminez la jonction de Phobos.</p>
+    </div>
+
+    <div class="methode" id="m5">
+      <span class="methode__num">Sur l'arme principale</span>
+      <h2>Dentelure, puis les éléments</h2>
+      <p>Le mod le plus important au départ est <strong>Dentelure</strong> : +15 % de dégâts de base par rang, jusqu'à +165 % au rang 10. Ces dégâts de base sont calculés avant tout le reste, donc tous vos autres mods de dégâts en profitent. Exemple : mon Acceltra fait 26 de dégâts d'impact sans aucun mod. Avec Dentelure au rang 6 (+105 %), elle passe à 53,3. Le double avec un seul mod, et près de 69 au rang 10.</p>
+      <p>Ensuite viennent les mods élémentaires : <strong>Porte-tempête</strong> pour l'électricité, <strong>Balle cryogénique</strong> pour le froid, <strong>Feu des enfers</strong> pour la chaleur et <strong>Chargeur infecté</strong> pour le poison. Chacun ajoute jusqu'à +90 % au rang 5, calculés sur vos dégâts déjà augmentés par Dentelure. Deux éléments posés ensemble se combinent : le froid et l'électricité donnent du magnétique.</p>
+      <div class="astuce">
+        <p><strong>L'ordre compte :</strong> les éléments se combinent deux par deux dans l'ordre de vos emplacements, la rangée du haut de gauche à droite, puis celle du bas. Sur mon Acceltra, avec Dentelure puis Balle cryogénique, Porte-tempête, Feu des enfers et Chargeur infecté, j'obtiens 80 de magnétique et 40 de gaz. En échangeant Porte-tempête et Feu des enfers, j'obtiens 56 d'explosion et 64 de corrosif. Le total ne bouge pas (173,2 dans les deux cas), mais ce ne sont pas les mêmes types de dégâts, et selon les ennemis, ça fait une vraie différence.</p>
+      </div>
+      <p>Le chemin parcouru : 26 sans mod, 173 avec Dentelure et quatre mods élémentaires, qui ne sont même pas tous au maximum.</p>
+      <p>Un dernier mod à connaître : <strong>Chambre divisée</strong>, jusqu'à +90 % de tir multiple au rang 5. Votre arme tire des projectiles en plus sans consommer de munitions supplémentaires, soit en moyenne presque deux fois plus de dégâts. Celui-là n'est pas dans le paquet du Professeur : c'est un mod rare qui tombe au hasard sur les ennemis.</p>
+    </div>
+
+    <div class="methode" id="m6">
+      <span class="methode__num">Les autres armes</span>
+      <h2>La même logique</h2>
+      <p>Sur l'arme secondaire, Nuée de dards. Sur la mêlée, Point de pression, jusqu'à +120 %, et Furie, qui accélère les attaques. Les mods de critique viendront plus tard, et seulement sur les armes qui ont de bonnes chances de critique de base.</p>
+    </div>
+
+    <div class="methode" id="m7">
+      <span class="methode__num">Monter ses mods</span>
+      <h2>Endo et crédits</h2>
+      <p>Un mod se monte à la station de mods de votre vaisseau, par fusion. Chaque rang coûte de l'Endo et des crédits, et le prix double presque à chaque rang. À titre indicatif :</p>
+      <ul>
+        <li>Dentelure du rang 0 au rang 10 : 20 460 Endo et 988 218 crédits.</li>
+        <li>Un mod élémentaire au rang 5 : 620 Endo et 29 946 crédits.</li>
+        <li>Chambre divisée au rang 5 : 930 Endo et 44 919 crédits.</li>
+      </ul>
+      <div class="astuce">
+        <p><strong>Mon conseil :</strong> montez d'abord les mods qui plafonnent au rang 5, comme les éléments. Ils coûtent peu et rapportent beaucoup au départ. Montez Dentelure par paliers, au fil de vos rentrées d'Endo. Et gardez en tête que chaque rang ajoute un point de drain : un mod au maximum ne sert à rien s'il ne rentre plus sur votre arme.</p>
+      </div>
+      <p><strong>Trois sources d'Endo au début :</strong></p>
+      <ul>
+        <li>Dissoudre vos mods en double, dans le menu des mods. Teshin vous le fait faire pendant la quête.</li>
+        <li>Échanger vos sculptures Ayatan auprès de Maroo, au Bazar de Maroo sur Mars. Elle propose aussi une chasse au trésor chaque semaine, et les étoiles Ayatan se posent sur une sculpture pour augmenter l'Endo reçu.</li>
+        <li>Plus tard, les Arbitrages, une fois la carte terminée.</li>
+      </ul>
+    </div>
+
+    <div class="methode" id="m8">
+      <span class="methode__num">Réacteur et Catalyseur</span>
+      <h2>Quand les utiliser</h2>
+      <p>Le <strong>Réacteur Orokin</strong> double pour toujours la capacité d'une Warframe, et le <strong>Catalyseur Orokin</strong> fait la même chose pour une arme : au rang 30, vous passez de 30 à 60 points. C'est ce qui vous permet de poser des mods montés au maximum sans manquer de place.</p>
+      <p>Le premier Réacteur est gratuit : il vous est donné en débloquant la jonction de Vénus. Pour y arriver, il faut avoir terminé Le Trophée de Vor et La Veillée de Saya, et avoir monté au moins un mod par fusion. Les suivants s'obtiennent avec les jetons des zones nocturnes ou s'achètent en platinum sur le marché.</p>
+      <div class="danger">
+        <p><strong>Ne les gaspillez pas :</strong> ils sont rares au début. Gardez-les pour la Warframe que vous jouez tous les jours et l'arme que vous comptez garder longtemps. Une arme montée juste pour la maîtrise, puis rangée, n'a pas besoin de Catalyseur : avec ses 15 points minimum, elle porte déjà deux ou trois mods.</p>
+      </div>
+      <p>Plus tard, vous croiserez aussi le Forma, qui ajoute ou change une polarité sur un emplacement, mais remet l'objet au rang 0. Ce n'est pas une priorité quand vous débutez.</p>
+    </div>
+
+    <p><strong>Le verdict du Celte :</strong> ce que j'aurais aimé savoir au début, c'est la réelle importance du modding, et sa profondeur. Pour vraiment comprendre ces systèmes, il faut s'y essayer soi-même, alors testez. Pour résumer : faites Le Professeur, mettez Vitalité et Redirection sur votre Warframe, Dentelure et un élément sur votre arme, montez d'abord les mods qui coûtent peu, et gardez votre premier Réacteur pour la Warframe que vous jouez vraiment.</p>
+  </div>
+
+  <div class="reagir">
+    <p>💬 Quelle Warframe vous a donné envie de vous intéresser au modding ? Dites-le au Clan :</p>
+    <a class="btn btn--ligne" href="https://discord.gg/t9NB724quv" target="_blank" rel="noopener">Sur Discord</a>
+    <a class="btn btn--ligne" href="https://x.com/Smartceltic01" target="_blank" rel="noopener">Sur X</a>
+  </div>
+
+  <div class="commentaires">
+    <h2>Commentaires</h2>
+    <div id="cusdis_thread"
+      data-host="https://cusdis.com"
+      data-app-id="dc2efc68-e368-41bd-be24-38572c2889e0"
+      data-page-id="guide-warframe-guide-comprendre-les-mods"
+      data-page-url="https://smartceltic.fr/guides/warframe-guide-comprendre-les-mods.html"
+      data-page-title="Warframe : le guide pour comprendre les Mods">
+    </div>
+    <script async defer src="https://cusdis.com/js/cusdis.es.js"></script>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__links">
+    <a href="https://www.youtube.com/@SmartCeltic01" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.twitch.tv/smartceltic" target="_blank" rel="noopener">Twitch</a>
+    <a href="https://x.com/Smartceltic01" target="_blank" rel="noopener">X</a>
+    <a href="https://www.instagram.com/smartceltic01/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@smartceltic01" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://discord.gg/t9NB724quv" target="_blank" rel="noopener">Discord</a>
+  </div>
+  <small>© 2026 Smartceltic. Ciao, bande de Celtes 🍀</small>
+</footer>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>
