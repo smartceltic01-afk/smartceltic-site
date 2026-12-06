@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-06T07:35:41+00:00",
+  "updated": "2026-12-06T20:32:19+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "q6mG4eEvjmM",
+      "title": "Enshrouded : construire un château médiéval, épisode 4, toits et créneaux (live FR)",
+      "published": "2026-11-29T15:25:22+00:00"
+    },
     {
       "id": "X1ljEUQawlw",
       "title": "[FR] Warframe · Préparer Tau, jour 3 : nouvelle Warframe et rang de maîtrise",
@@ -26,11 +31,6 @@
       "id": "xgVTOt4A778",
       "title": "Warframe Tau : Perita, Brysko et les nouveaux modes (live FR)",
       "published": "2026-12-04T14:11:25+00:00"
-    },
-    {
-      "id": "HQhSVp5SNV8",
-      "title": "Warframe Tau : par où commencer, premières heures en direct (FR)",
-      "published": "2026-12-04T14:10:00+00:00"
     }
   ]
 }
