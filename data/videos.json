@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-07T08:15:03+00:00",
+  "updated": "2026-12-08T02:01:05+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "kwgT2LMORyM",
+      "title": "Enshrouded : construire un château, épisode 5 (live FR)",
+      "published": "2026-12-07T22:49:24+00:00"
+    },
+    {
+      "id": "SGDNe2vvOQ0",
+      "title": "Warframe : champ de vision 90 et caméra, les réglages à changer #shorts",
+      "published": "2026-12-07T17:00:38+00:00"
+    },
+    {
+      "id": "KU_HWX0EdK8",
+      "title": "Warframe : Réglages graphiques et gameplay pour être plus efficace",
+      "published": "2026-12-07T16:00:36+00:00"
+    },
     {
       "id": "q6mG4eEvjmM",
       "title": "Enshrouded : construire un château médiéval, épisode 4, toits et créneaux (live FR)",
@@ -16,21 +31,6 @@
       "id": "6H4efDTusOI",
       "title": "Diablo 4, Path of Exile 2 ou Last Epoch : lequel pour vous ? #shorts",
       "published": "2026-12-04T18:00:16+00:00"
-    },
-    {
-      "id": "EJK_wbtTnz4",
-      "title": "Diablo 4, Last Epoch ou Path of Exile 2 : lequel choisir en 2026 ?",
-      "published": "2026-12-04T16:00:03+00:00"
-    },
-    {
-      "id": "Tyg6zix715Q",
-      "title": "Path of Exile 2 1.0 : premier live, début de campagne (FR)",
-      "published": "2026-12-04T14:12:49+00:00"
-    },
-    {
-      "id": "xgVTOt4A778",
-      "title": "Warframe Tau : Perita, Brysko et les nouveaux modes (live FR)",
-      "published": "2026-12-04T14:11:25+00:00"
     }
   ]
 }
