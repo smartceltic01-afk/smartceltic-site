@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-09T11:24:15+00:00",
+  "updated": "2026-12-10T03:03:07+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "HQhSVp5SNV8",
+      "title": "Warframe Tau : par où commencer, premières heures en direct (FR)",
+      "published": "2026-12-09T21:36:43+00:00"
+    },
+    {
+      "id": "cmMJGH4AKTg",
+      "title": "Enshrouded : la pierre qui invoque un Faucheur creux allié (33 % par ennemi tué) #shorts",
+      "published": "2026-12-09T17:00:39+00:00"
+    },
+    {
+      "id": "8ahxtV6ssHQ",
+      "title": "Enshrouded 1.0 : obtenir la pierre du Faucheur creux allié (nécromancie supérieure)",
+      "published": "2026-12-09T16:00:38+00:00"
+    },
     {
       "id": "kwgT2LMORyM",
       "title": "Enshrouded : construire un château, épisode 5 (live FR)",
@@ -16,21 +31,6 @@
       "id": "KU_HWX0EdK8",
       "title": "Warframe : Réglages graphiques et gameplay pour être plus efficace",
       "published": "2026-12-07T16:00:36+00:00"
-    },
-    {
-      "id": "q6mG4eEvjmM",
-      "title": "Enshrouded : construire un château médiéval, épisode 4, toits et créneaux (live FR)",
-      "published": "2026-12-06T20:42:09+00:00"
-    },
-    {
-      "id": "X1ljEUQawlw",
-      "title": "[FR] Warframe · Préparer Tau, jour 3 : nouvelle Warframe et rang de maîtrise",
-      "published": "2026-12-04T18:24:32+00:00"
-    },
-    {
-      "id": "6H4efDTusOI",
-      "title": "Diablo 4, Path of Exile 2 ou Last Epoch : lequel pour vous ? #shorts",
-      "published": "2026-12-04T18:00:16+00:00"
     }
   ]
 }
