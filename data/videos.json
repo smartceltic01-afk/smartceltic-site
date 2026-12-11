@@ -1,11 +1,26 @@
 {
-  "updated": "2026-12-10T22:46:17+00:00",
+  "updated": "2026-12-11T15:07:47+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
     {
+      "id": "xgVTOt4A778",
+      "title": "Warframe Tau : Perita, Brysko et les nouveaux modes (live FR)",
+      "published": "2026-12-04T14:11:25+00:00"
+    },
+    {
+      "id": "xBYpDiG1-Bw",
+      "title": "Path of Exile 2 1.0 : 5 changements confort (écran de mort, pause, manette) #shorts",
+      "published": "2026-12-11T08:30:31+00:00"
+    },
+    {
+      "id": "NTpVQWG-UAU",
+      "title": "Path of Exile 2 : les points clés pour bien débuter la 1.0",
+      "published": "2026-12-11T07:30:39+00:00"
+    },
+    {
       "id": "BvnVZwMN_78",
       "title": "Warframe Tau : farm des schémas de Brysko et montée en rang de maîtrise (live FR)",
-      "published": "2026-12-10T08:31:50+00:00"
+      "published": "2026-12-10T23:11:44+00:00"
     },
     {
       "id": "HQhSVp5SNV8",
@@ -16,21 +31,6 @@
       "id": "cmMJGH4AKTg",
       "title": "Enshrouded : la pierre qui invoque un Faucheur creux allié (33 % par ennemi tué) #shorts",
       "published": "2026-12-09T17:00:39+00:00"
-    },
-    {
-      "id": "8ahxtV6ssHQ",
-      "title": "Enshrouded 1.0 : obtenir la pierre du Faucheur creux allié (nécromancie supérieure)",
-      "published": "2026-12-09T16:00:38+00:00"
-    },
-    {
-      "id": "kwgT2LMORyM",
-      "title": "Enshrouded : construire un château, épisode 5 (live FR)",
-      "published": "2026-12-07T22:49:24+00:00"
-    },
-    {
-      "id": "SGDNe2vvOQ0",
-      "title": "Warframe : champ de vision 90 et caméra, les réglages à changer #shorts",
-      "published": "2026-12-07T17:00:38+00:00"
     }
   ]
 }
