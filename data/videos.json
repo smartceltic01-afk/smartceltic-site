@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-13T04:27:30+00:00",
+  "updated": "2026-12-13T21:38:48+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "Tyg6zix715Q",
+      "title": "Path of Exile 2 1.0 : premier live, début de campagne (FR)",
+      "published": "2026-12-13T21:01:51+00:00"
+    },
+    {
+      "id": "vAjV6GBlSL8",
+      "title": "Dawnwalker sacré meilleur RPG : mérité ? #shorts",
+      "published": "2026-12-13T17:00:31+00:00"
+    },
+    {
+      "id": "NPpf1aHPYXw",
+      "title": "The Blood of Dawnwalker meilleur RPG de l'année : mérité ?",
+      "published": "2026-12-13T16:00:35+00:00"
+    },
     {
       "id": "vZH1EAHo_aI",
       "title": "Warframe Tau : les nouveaux mods et monter en rang de maîtrise (live FR)",
@@ -16,21 +31,6 @@
       "id": "FaaANqP4OFI",
       "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
       "published": "2026-12-12T11:29:42+00:00"
-    },
-    {
-      "id": "1DOzy660XWs",
-      "title": "Path of Exile 2 : build Ombre aux dagues, la campagne et les gemmes (live FR)",
-      "published": "2026-12-12T11:28:06+00:00"
-    },
-    {
-      "id": "xgVTOt4A778",
-      "title": "Warframe Tau : Perita, Brysko et les nouveaux modes (live FR)",
-      "published": "2026-12-11T21:26:35+00:00"
-    },
-    {
-      "id": "xBYpDiG1-Bw",
-      "title": "Path of Exile 2 1.0 : 5 changements confort (écran de mort, pause, manette) #shorts",
-      "published": "2026-12-11T08:30:31+00:00"
     }
   ]
 }
