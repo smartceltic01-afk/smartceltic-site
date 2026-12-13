@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-12T09:35:43+00:00",
+  "updated": "2026-12-13T04:27:30+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "vZH1EAHo_aI",
+      "title": "Warframe Tau : les nouveaux mods et monter en rang de maîtrise (live FR)",
+      "published": "2026-12-12T11:32:11+00:00"
+    },
+    {
+      "id": "W50MKxIuMCY",
+      "title": "Warframe Tau : farmer la réputation des nouveaux syndicats (live FR)",
+      "published": "2026-12-12T11:30:57+00:00"
+    },
+    {
+      "id": "FaaANqP4OFI",
+      "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
+      "published": "2026-12-12T11:29:42+00:00"
+    },
+    {
+      "id": "1DOzy660XWs",
+      "title": "Path of Exile 2 : build Ombre aux dagues, la campagne et les gemmes (live FR)",
+      "published": "2026-12-12T11:28:06+00:00"
+    },
     {
       "id": "xgVTOt4A778",
       "title": "Warframe Tau : Perita, Brysko et les nouveaux modes (live FR)",
@@ -11,26 +31,6 @@
       "id": "xBYpDiG1-Bw",
       "title": "Path of Exile 2 1.0 : 5 changements confort (écran de mort, pause, manette) #shorts",
       "published": "2026-12-11T08:30:31+00:00"
-    },
-    {
-      "id": "NTpVQWG-UAU",
-      "title": "Path of Exile 2 : les points clés pour bien débuter la 1.0",
-      "published": "2026-12-11T07:30:39+00:00"
-    },
-    {
-      "id": "BvnVZwMN_78",
-      "title": "Warframe Tau : farm des schémas de Brysko et montée en rang de maîtrise (live FR)",
-      "published": "2026-12-10T23:11:44+00:00"
-    },
-    {
-      "id": "HQhSVp5SNV8",
-      "title": "Warframe Tau : par où commencer, premières heures en direct (FR)",
-      "published": "2026-12-09T21:36:43+00:00"
-    },
-    {
-      "id": "cmMJGH4AKTg",
-      "title": "Enshrouded : la pierre qui invoque un Faucheur creux allié (33 % par ennemi tué) #shorts",
-      "published": "2026-12-09T17:00:39+00:00"
     }
   ]
 }
