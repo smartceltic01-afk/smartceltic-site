@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-14T14:07:43+00:00",
+  "updated": "2026-12-15T13:57:26+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "1DOzy660XWs",
+      "title": "Path of Exile 2 : build Ombre aux dagues, la campagne et les gemmes (live FR)",
+      "published": "2026-12-15T09:39:53+00:00"
+    },
+    {
+      "id": "zjBfYwocg8k",
+      "title": "Path of Exile 2 est gratuit : faut-il payer quelque chose ? #shorts",
+      "published": "2026-12-14T17:00:24+00:00"
+    },
+    {
+      "id": "q-Q9Xkre_zA",
+      "title": "Path of Exile 2 : bien débuter quand on n'y connaît rien",
+      "published": "2026-12-14T16:00:29+00:00"
+    },
     {
       "id": "Tyg6zix715Q",
       "title": "Path of Exile 2 1.0 : premier live, début de campagne (FR)",
@@ -16,21 +31,6 @@
       "id": "NPpf1aHPYXw",
       "title": "The Blood of Dawnwalker meilleur RPG de l'année : mérité ?",
       "published": "2026-12-13T16:00:35+00:00"
-    },
-    {
-      "id": "vZH1EAHo_aI",
-      "title": "Warframe Tau : les nouveaux mods et monter en rang de maîtrise (live FR)",
-      "published": "2026-12-12T11:32:11+00:00"
-    },
-    {
-      "id": "W50MKxIuMCY",
-      "title": "Warframe Tau : farmer la réputation des nouveaux syndicats (live FR)",
-      "published": "2026-12-12T11:30:57+00:00"
-    },
-    {
-      "id": "FaaANqP4OFI",
-      "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
-      "published": "2026-12-12T11:29:42+00:00"
     }
   ]
 }
