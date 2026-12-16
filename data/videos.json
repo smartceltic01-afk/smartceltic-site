@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-16T08:34:47+00:00",
+  "updated": "2026-12-16T21:04:49+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "FaaANqP4OFI",
+      "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
+      "published": "2026-12-12T11:29:42+00:00"
+    },
+    {
+      "id": "ntykEeuqiGc",
+      "title": "Path of Exile 2 : 5,9 s ou 0,1 s ? Ce que changent les gemmes de soutien #shorts",
+      "published": "2026-12-16T17:00:15+00:00"
+    },
+    {
+      "id": "rV8DODW9_qc",
+      "title": "Path of Exile 2 : les gemmes enfin expliquées (guide débutant)",
+      "published": "2026-12-16T16:00:37+00:00"
+    },
     {
       "id": "1DOzy660XWs",
       "title": "Path of Exile 2 : build Ombre aux dagues, la campagne et les gemmes (live FR)",
@@ -16,21 +31,6 @@
       "id": "q-Q9Xkre_zA",
       "title": "Path of Exile 2 : bien débuter quand on n'y connaît rien",
       "published": "2026-12-14T16:00:29+00:00"
-    },
-    {
-      "id": "Tyg6zix715Q",
-      "title": "Path of Exile 2 1.0 : premier live, début de campagne (FR)",
-      "published": "2026-12-13T21:01:51+00:00"
-    },
-    {
-      "id": "vAjV6GBlSL8",
-      "title": "Dawnwalker sacré meilleur RPG : mérité ? #shorts",
-      "published": "2026-12-13T17:00:31+00:00"
-    },
-    {
-      "id": "NPpf1aHPYXw",
-      "title": "The Blood of Dawnwalker meilleur RPG de l'année : mérité ?",
-      "published": "2026-12-13T16:00:35+00:00"
     }
   ]
 }
