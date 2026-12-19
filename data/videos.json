@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-18T21:59:33+00:00",
+  "updated": "2026-12-19T12:10:30+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "gzBKd2iFH3s",
+      "title": "Warframe Tau : Brysko, réputation des syndicats et rang de maîtrise (live FR)",
+      "published": "2026-12-19T11:01:00+00:00"
+    },
+    {
+      "id": "ZSlPLWOROKs",
+      "title": "Path of Exile 2 : premiers pas en fin de jeu avec l’Ombre Assassin (live FR)",
+      "published": "2026-12-19T10:59:43+00:00"
+    },
     {
       "id": "LGgugIw5gvM",
       "title": "Path of Exile 2 : build Ombre Assassin, acte 4 vers l’acte 5 (live FR)",
@@ -21,16 +31,6 @@
       "id": "FaaANqP4OFI",
       "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
       "published": "2026-12-16T22:57:17+00:00"
-    },
-    {
-      "id": "ntykEeuqiGc",
-      "title": "Path of Exile 2 : 5,9 s ou 0,1 s ? Ce que changent les gemmes de soutien #shorts",
-      "published": "2026-12-16T17:00:15+00:00"
-    },
-    {
-      "id": "rV8DODW9_qc",
-      "title": "Path of Exile 2 : les gemmes enfin expliquées (guide débutant)",
-      "published": "2026-12-16T16:00:37+00:00"
     }
   ]
 }
