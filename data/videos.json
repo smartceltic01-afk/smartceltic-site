@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-19T21:19:28+00:00",
+  "updated": "2026-12-20T12:18:57+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "M-9tnEtNOSc",
+      "title": "Path of Exile 2 : on finit la campagne avec une Ombre Assassin (live FR)",
+      "published": "2026-12-17T13:30:44+00:00"
+    },
     {
       "id": "gzBKd2iFH3s",
       "title": "Warframe Tau : Brysko, réputation des syndicats et rang de maîtrise (live FR)",
@@ -26,11 +31,6 @@
       "id": "MbmfsQeGYQQ",
       "title": "PoE2 Zéro base #3 : améliorer vos objets pour booster votre build",
       "published": "2026-12-18T16:00:26+00:00"
-    },
-    {
-      "id": "FaaANqP4OFI",
-      "title": "Path of Exile 2 : lire ses objets et faire progresser son build dagues (live FR)",
-      "published": "2026-12-16T22:57:17+00:00"
     }
   ]
 }
