@@ -1,7 +1,12 @@
 {
-  "updated": "2026-12-24T13:54:31+00:00",
+  "updated": "2026-12-24T22:56:17+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "gmAqtrFhUbA",
+      "title": "Path of Exile 2 : ce que cache la touche Alt (paliers T1 à T9) #shorts",
+      "published": "2026-12-24T17:00:39+00:00"
+    },
     {
       "id": "gzBKd2iFH3s",
       "title": "Warframe Tau : Brysko, réputation des syndicats et rang de maîtrise (live FR)",
@@ -26,11 +31,6 @@
       "id": "ZSlPLWOROKs",
       "title": "Path of Exile 2 : acte 5 et fin de campagne avec une Ombre Assassin (live FR)",
       "published": "2026-12-22T04:03:16+00:00"
-    },
-    {
-      "id": "M-9tnEtNOSc",
-      "title": "Path of Exile 2 : on finit la campagne avec une Ombre Assassin (live FR)",
-      "published": "2026-12-20T22:25:09+00:00"
     }
   ]
 }
