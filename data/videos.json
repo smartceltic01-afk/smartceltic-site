@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-26T13:05:33+00:00",
+  "updated": "2026-12-26T21:50:59+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "zuCMN4kjtL0",
+      "title": "Crimson Desert : liberté totale, mais des boss pénibles #shorts",
+      "published": "2026-12-26T17:00:27+00:00"
+    },
+    {
+      "id": "HgNrAH-hwZs",
+      "title": "2026 en RPG : les 7 jeux qui m'ont marqué",
+      "published": "2026-12-26T16:00:39+00:00"
+    },
     {
       "id": "gmAqtrFhUbA",
       "title": "Path of Exile 2 : ce que cache la touche Alt (paliers T1 à T9) #shorts",
@@ -21,16 +31,6 @@
       "id": "bScTcg0T7Fo",
       "title": "The Witcher 3 vous manque ? 5 RPG à faire ensuite",
       "published": "2026-12-22T16:00:28+00:00"
-    },
-    {
-      "id": "dG45vpLAD_Q",
-      "title": "Path of Exile 2 : acte 5 et fin de campagne avec une Ombre Assassin (live FR)",
-      "published": "2026-12-22T10:15:36+00:00"
-    },
-    {
-      "id": "ZSlPLWOROKs",
-      "title": "Path of Exile 2 : acte 5 et fin de campagne avec une Ombre Assassin (live FR)",
-      "published": "2026-12-22T04:03:16+00:00"
     }
   ]
 }
