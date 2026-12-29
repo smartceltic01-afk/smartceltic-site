@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-28T22:29:11+00:00",
+  "updated": "2026-12-29T19:58:29+00:00",
   "channel_id": "UC8wnNfHi1TprmMfVUuWjYNg",
   "videos": [
+    {
+      "id": "bywfzDbqh7Q",
+      "title": "Path of Exile 2 : la suite avec une Ombre Assassin, build et progression (live FR)",
+      "published": "2026-12-29T09:52:50+00:00"
+    },
+    {
+      "id": "4KH-AlSbQ3I",
+      "title": "Warframe Tau : nouveaux mods et rang de maîtrise, la suite (live FR)",
+      "published": "2026-12-29T09:51:34+00:00"
+    },
+    {
+      "id": "V95rGmQpgUo",
+      "title": "Enshrouded : construire sa base pas à pas, la suite (live FR)",
+      "published": "2026-12-29T09:50:17+00:00"
+    },
     {
       "id": "lqjuCLbG6No",
       "title": "Lords of the Fallen II : je veux des boss qu'on comprend #shorts",
@@ -16,21 +31,6 @@
       "id": "zuCMN4kjtL0",
       "title": "Crimson Desert : liberté totale, mais des boss pénibles #shorts",
       "published": "2026-12-26T17:00:27+00:00"
-    },
-    {
-      "id": "HgNrAH-hwZs",
-      "title": "2026 en RPG : les 7 jeux qui m'ont marqué",
-      "published": "2026-12-26T16:00:39+00:00"
-    },
-    {
-      "id": "gmAqtrFhUbA",
-      "title": "Path of Exile 2 : ce que cache la touche Alt (paliers T1 à T9) #shorts",
-      "published": "2026-12-24T17:00:39+00:00"
-    },
-    {
-      "id": "gzBKd2iFH3s",
-      "title": "Warframe Tau : Brysko, réputation des syndicats et rang de maîtrise (live FR)",
-      "published": "2026-12-23T00:19:42+00:00"
     }
   ]
 }
