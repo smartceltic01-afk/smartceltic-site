@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz : Que fait votre boss de RPG le 1er janvier ? | Smartceltic</title>
+<meta name="description" content="Colosse, Spectre, Gardien, Invocateur ou Déchu ? 8 questions pour savoir ce que fait votre boss de RPG le 1er janvier, après un réveillon bien arrosé.">
+<meta name="keywords" content="quiz rpg, quiz nouvel an, boss de rpg, quiz gaming français, 1er janvier, réveillon">
+<meta property="og:title" content="Que fait votre boss de RPG le 1er janvier ?">
+<meta property="og:description" content="Colosse, Spectre, Gardien, Invocateur ou Déchu ? 8 questions pour le découvrir. 🍀">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://smartceltic.fr/quiz/boss-rpg-1er-janvier-lendemain-reveillon.html">
+<meta property="og:image" content="https://smartceltic.fr/assets/og-quiz-boss-1er-janvier.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Oswald:wght@400;500&family=Alegreya+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.quiz { max-width: 680px; margin: 0 auto; padding: 3.5rem 1.25rem 5rem; }
+.quiz__progress { display: flex; gap: .55rem; justify-content: center; margin-bottom: 2.2rem; }
+.quiz__progress .tri { width: 16px; height: 15px; background: #2a241c; transition: background .25s; }
+.quiz__progress .tri.is-done { background: var(--or); }
+.quiz h1 {
+  font-family: var(--display); font-weight: 700; text-align: center;
+  font-size: clamp(1.5rem, 4.5vw, 2.1rem); letter-spacing: .06em; margin-bottom: .6rem;
+}
+.quiz__sub { text-align: center; color: var(--brume); margin-bottom: 2.5rem; }
+.quiz__q {
+  font-family: var(--display); font-size: clamp(1.1rem, 3vw, 1.35rem);
+  line-height: 1.45; margin-bottom: 1.6rem; min-height: 3.2em;
+}
+.quiz__answers { display: flex; flex-direction: column; gap: .8rem; }
+.quiz__answer {
+  text-align: left; font-family: var(--body); font-size: 1.05rem; line-height: 1.5;
+  background: var(--pierre); color: var(--parchemin);
+  border: 1px solid rgba(138,106,69,.35); border-radius: 3px;
+  padding: 1rem 1.2rem; cursor: pointer;
+  display: flex; gap: .9rem; align-items: baseline;
+  transition: background .15s, border-color .15s, transform .12s;
+}
+.quiz__answer:hover { background: var(--braise); border-color: var(--or); transform: translateX(4px); }
+.quiz__answer .tri { transform: translateY(1px); flex: none; }
+.resultat { display: none; text-align: center; }
+.resultat__label {
+  font-family: var(--label); font-size: .82rem; letter-spacing: .22em;
+  text-transform: uppercase; color: var(--brume); margin-bottom: .8rem;
+}
+.resultat h2 {
+  font-family: var(--display); font-weight: 700;
+  font-size: clamp(1.7rem, 5.5vw, 2.6rem); letter-spacing: .06em;
+  margin-bottom: 1.4rem;
+}
+.resultat__desc { max-width: 32rem; margin: 0 auto 1rem; font-size: 1.12rem; }
+.resultat__devise {
+  font-family: var(--display); color: var(--or); letter-spacing: .12em;
+  margin: 1.6rem 0 1.4rem; font-size: 1rem;
+}
+.resultat__jeux {
+  max-width: 32rem; margin: 0 auto 2rem; padding: 1rem 1.2rem;
+  background: var(--pierre); border-radius: 4px; text-align: left; font-size: 1rem;
+}
+.resultat__jeux strong { color: var(--or); display: block; margin-bottom: .4rem; font-family: var(--label); letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
+.resultat__pour-toi {
+  max-width: 32rem; margin: 0 auto 2.2rem; padding: 1rem 1.2rem;
+  border: 1px solid var(--or); border-radius: 4px; background: rgba(212,165,116,.06);
+  text-align: left; font-size: 1rem;
+}
+.resultat__pour-toi strong { color: var(--or); display: block; margin-bottom: .5rem; font-family: var(--label); letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
+.resultat__pour-toi a { color: var(--parchemin); }
+.resultat__pour-toi a:hover { color: var(--or); }
+.resultat__actions { display: flex; flex-direction: column; gap: .9rem; align-items: center; }
+.video-cta {
+  margin-top: 3rem; border: 1px solid var(--or-sombre); border-radius: 3px;
+  padding: 1.6rem; text-align: center;
+}
+.video-cta p { margin-bottom: 1rem; }
+.refaire { margin-top: 2.5rem; }
+.refaire button {
+  background: none; border: none; color: var(--brume); cursor: pointer;
+  font-family: var(--label); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase;
+}
+.refaire button:hover { color: var(--or); }
+@media (prefers-reduced-motion: reduce) { .quiz__answer:hover { transform: none; } }
+</style>
+</head>
+<body data-racine="../">
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="nav__inner">
+    <a class="nav__brand" href="../"><span class="tri" aria-hidden="true"></span>SMARTCELTIC</a>
+    <div class="nav__links">
+      <a href="../#videos">Vidéos</a>
+      <a href="../#guides">Guides</a>
+      <a href="../news/">Actu RPG</a>
+      <a href="./quel-joueur-rpg.html">Quiz</a>
+      <a href="../#soutenir">Soutenir</a>
+    </div>
+    <a class="live" id="live-nav" href="https://www.twitch.tv/smartceltic" target="_blank" rel="noopener">
+      <span class="live__dot" aria-hidden="true"></span><span class="live__txt">Twitch</span>
+    </a>
+  </div>
+</nav>
+
+<main class="quiz">
+  <div id="ecran-quiz">
+    <div class="quiz__progress" id="progress" aria-hidden="true"></div>
+    <h1>Que fait votre boss de RPG le 1er janvier ?</h1>
+    <p class="quiz__sub">Après un réveillon bien arrosé · 8 questions · Colosse, Spectre, Gardien, Invocateur ou Déchu ?</p>
+    <p class="quiz__q" id="question"></p>
+    <div class="quiz__answers" id="answers"></div>
+  </div>
+
+  <div class="resultat" id="ecran-resultat">
+    <p class="resultat__label">Votre boss, le lendemain du réveillon</p>
+    <h2 id="res-titre"></h2>
+    <p class="resultat__desc" id="res-desc"></p>
+    <p class="resultat__devise" id="res-devise"></p>
+
+    <div class="resultat__jeux">
+      <strong>Les boss qui vous ressemblent le 1er janvier</strong>
+      <span id="res-jeux"></span>
+    </div>
+
+    <div class="resultat__pour-toi" id="bloc-liens" style="display:none;">
+      <strong>Sur le site, pour vous</strong>
+      <span id="res-liens"></span>
+    </div>
+
+    <div class="resultat__actions">
+      <a class="btn btn--rouge" id="btn-partage" href="#" target="_blank" rel="noopener">Partager mon boss sur X</a>
+      <a class="btn btn--ligne" href="https://discord.gg/t9NB724quv" target="_blank" rel="noopener">Rejoindre le Clan sur Discord</a>
+    </div>
+
+    <div class="video-cta">
+      <p>🎬 <strong>Guides, builds et actu RPG en français.</strong><br>
+      Rejoignez la bande de Celtes sur la chaîne :</p>
+      <a class="btn btn--rouge" href="https://www.youtube.com/@SmartCeltic01?sub_confirmation=1" target="_blank" rel="noopener">▶ Rejoindre la chaîne</a>
+    </div>
+
+    <div class="refaire"><button id="btn-refaire">↻ Refaire le test</button></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer__links">
+    <a href="https://www.youtube.com/@SmartCeltic01" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://www.twitch.tv/smartceltic" target="_blank" rel="noopener">Twitch</a>
+    <a href="https://x.com/Smartceltic01" target="_blank" rel="noopener">X</a>
+    <a href="https://www.instagram.com/smartceltic01/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.tiktok.com/@smartceltic01" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://discord.gg/t9NB724quv" target="_blank" rel="noopener">Discord</a>
+  </div>
+  <small>© 2026 Smartceltic. Ciao, bande de Celtes 🍀</small>
+</footer>
+
+<script>
+const QUESTIONS = [
+  { q: "Le 1er janvier, il est enfin l'heure de se lever. Dans quel état vous réveillez-vous ?",
+    a: [["col", "Il est 16 h. J'ouvre un œil, je le referme. Le monde attendra."],
+        ["spe", "Je n'ai aucun souvenir d'être rentré. Mais je suis dans mon lit, c'est l'essentiel."],
+        ["gar", "7 h, comme tous les jours. Un serment ne connaît pas la gueule de bois."],
+        ["inv", "Mes sbires m'apportent un café. Enfin, ils essaient."],
+        ["dec", "Trop tôt. Et les souvenirs de la veille me reviennent d'un coup."]] },
+  { q: "Premier regard sur votre repaire. Que voyez-vous ?",
+    a: [["col", "Un mur en moins. Je crois que c'est moi."],
+        ["spe", "Des traces partout, mais aucune ne mène à moi."],
+        ["gar", "Tout est rangé. Je l'ai fait avant de dormir, par réflexe."],
+        ["inv", "Un chaos total, mais mes sbires s'en occupent déjà."],
+        ["dec", "Des verres, des lettres, des souvenirs. Chaque objet me rappelle quelque chose."]] },
+  { q: "Votre remède contre la gueule de bois ?",
+    a: [["col", "Un tonneau d'eau bu d'un trait, puis une sieste."],
+        ["spe", "Un bain de brume sur le toit, seul, à l'aube."],
+        ["gar", "Une ronde complète de la forteresse. Marcher remet les idées en place."],
+        ["inv", "Une potion préparée par mes sbires. Je n'ai pas demandé la liste des ingrédients."],
+        ["dec", "Aucun. Je mérite ce mal de crâne."]] },
+  { q: "Un aventurier frappe à la porte ce matin. Votre réaction ?",
+    a: [["col", "Je ne me lève pas. S'il veut entrer, il enfoncera la porte."],
+        ["spe", "Je ne suis pas là. Plus exactement, je ne suis nulle part."],
+        ["gar", "J'ouvre, impeccable, comme si de rien n'était. L'honneur avant tout."],
+        ["inv", "Je l'envoie accueillir mes sbires. Ils sont tous plus frais que moi."],
+        ["dec", "Je lui demande de revenir demain. Ou jamais."]] },
+  { q: "Votre résolution pour la nouvelle année ?",
+    a: [["col", "Dormir davantage et frapper moins fort. Je ne tiendrai que la première."],
+        ["spe", "Disparaître plus souvent. C'est la seule que je tiens chaque année."],
+        ["gar", "Protéger encore mieux ce que je protège. Même résolution, chaque année, toujours tenue."],
+        ["inv", "Recruter davantage. Il n'y a jamais assez de sbires."],
+        ["dec", "Tourner la page, enfin. Je la note chaque année."]] },
+  { q: "Votre plus gros souvenir du réveillon ?",
+    a: [["col", "J'ai gagné un bras de fer contre une colonne. Elle a perdu un morceau."],
+        ["spe", "J'ai traversé toute la fête sans que personne ne me voie arriver ni partir."],
+        ["gar", "J'ai refusé de lever mon verre avant minuit. Le protocole, c'est le protocole."],
+        ["inv", "J'ai fait chanter tous mes sbires en chœur. Fort. Faux."],
+        ["dec", "J'ai trinqué à ceux qui ne sont plus là. Puis à ceux qui reviendront peut-être."]] },
+  { q: "Le déjeuner du 1er janvier ?",
+    a: [["col", "Un sanglier entier. Je ne partage pas."],
+        ["spe", "Quelques bouchées avalées debout, dans l'ombre."],
+        ["gar", "Un repas sobre, à heure fixe, à ma place habituelle."],
+        ["inv", "Un banquet préparé par mes sbires, que je supervise à peine."],
+        ["dec", "Les restes de la veille, face à une chaise vide."]] },
+  { q: "Le soir tombe. Que faites-vous avant de vous coucher ?",
+    a: [["col", "Je me rendors là où je suis. Le sol est très bien."],
+        ["spe", "Je repars dans la nuit. Les fêtes sont finies, la chasse reprend."],
+        ["gar", "Je reprends mon poste devant la porte. Le repos n'est qu'une pause."],
+        ["inv", "Je compte mes sbires. Il en manque trois. Ils ont fêté la nouvelle année sans moi."],
+        ["dec", "Je regarde la lune un long moment. Demain, tout recommencera."]] }
+];
+
+const RESULTATS = {
+  col: {
+    titre: "LE COLOSSE", couleur: "#C8102E",
+    desc: "Lent, massif, indéplaçable. Le 1er janvier, vous ne courez après rien : vous dormez là où vous êtes tombé, et malheur à celui qui vous réveille avant 16 h. Votre force n'a jamais eu besoin d'énergie pour impressionner.",
+    devise: "« Revenez demain. Ou après-demain. »",
+    jeux: "Les géants massifs des soulslikes, ceux qu'il vaut mieux contourner que réveiller.",
+    liens: null,
+    partage: "Le test est sans appel : le lendemain de réveillon, mon boss de RPG est LE COLOSSE 🗿 Je dors encore."
+  },
+  spe: {
+    titre: "LE SPECTRE", couleur: "#9B7FD4",
+    desc: "Insaisissable, même un lendemain de fête. Vous avez quitté le réveillon sans que personne ne vous voie partir, et personne ne saura jamais où vous avez passé la matinée. Le joueur ne vous cherche plus : il se demande si vous avez existé.",
+    devise: "« Vous ne m'avez pas vu. Moi non plus. »",
+    jeux: "Les boss rapides et fuyants, ceux dont la trace se perd en pleine phase 2.",
+    liens: null,
+    partage: "Le test est sans appel : le lendemain de réveillon, mon boss de RPG est LE SPECTRE 👻 Introuvable."
+  },
+  gar: {
+    titre: "LE GARDIEN", couleur: "#D4A574",
+    desc: "Debout à 7 h, comme chaque matin. La gueule de bois ne vous concerne pas : vous avez un poste, une porte et un serment. Pendant que les autres dorment, vous balayez les confettis et vous reprenez votre garde.",
+    devise: "« Le 1er janvier est un jour comme les autres. »",
+    jeux: "Les sentinelles loyales, celles qui n'abandonnent jamais leur porte, même le jour de l'an.",
+    liens: null,
+    partage: "Le test est sans appel : le lendemain de réveillon, mon boss de RPG est LE GARDIEN 🛡️ Déjà à mon poste."
+  },
+  inv: {
+    titre: "L'INVOCATEUR", couleur: "#5BA873",
+    desc: "Vous ne rangez rien vous-même. Vos sbires nettoient, cuisinent, soignent la gueule de bois et vous apportent le café. Vous supervisez, avec l'autorité tranquille de celui qui a toujours une armée sous la main.",
+    devise: "« Pourquoi me fatiguer, quand j'ai des sbires ? »",
+    jeux: "Les boss qui combattent entourés, et qui font travailler les autres même le jour de l'an.",
+    liens: null,
+    partage: "Le test est sans appel : le lendemain de réveillon, mon boss de RPG est L'INVOCATEUR 🕸️ Mes sbires font le ménage."
+  },
+  dec: {
+    titre: "LE DÉCHU", couleur: "#6BA3C8",
+    desc: "Le réveillon laisse chez vous un goût de nostalgie. Entre les verres vides et les bonnes résolutions, vous repensez à ce que vous avez perdu et à ce que l'année pourrait enfin changer. Le 1er janvier est votre deuxième phase : plus lente, plus lourde, plus sincère.",
+    devise: "« Cette année, c'est promis, je tourne la page. »",
+    jeux: "Les boss tragiques, plus mélancoliques que méchants, que le joueur vainc avec un pincement au cœur.",
+    liens: null,
+    partage: "Le test est sans appel : le lendemain de réveillon, mon boss de RPG est LE DÉCHU 🌙 Cette année, je tourne la page."
+  }
+};
+
+const URL_QUIZ = "https://smartceltic.fr/quiz/boss-rpg-1er-janvier-lendemain-reveillon.html";
+let etape = 0;
+const scores = { col: 0, spe: 0, gar: 0, inv: 0, dec: 0 };
+
+const elQ = document.getElementById("question");
+const elA = document.getElementById("answers");
+const elP = document.getElementById("progress");
+
+function rendreProgress() {
+  elP.innerHTML = QUESTIONS.map((_, i) =>
+    `<span class="tri ${i < etape ? "is-done" : ""}"></span>`).join("");
+}
+
+function melanger(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function rendreQuestion() {
+  rendreProgress();
+  const { q, a } = QUESTIONS[etape];
+  elQ.textContent = (etape + 1) + ". " + q;
+  elA.innerHTML = "";
+  melanger(a).forEach(([type, texte]) => {
+    const btn = document.createElement("button");
+    btn.className = "quiz__answer";
+    btn.innerHTML = `<span class="tri" aria-hidden="true"></span><span>${texte}</span>`;
+    btn.addEventListener("click", () => {
+      scores[type]++;
+      etape++;
+      etape < QUESTIONS.length ? rendreQuestion() : rendreResultat();
+    });
+    elA.appendChild(btn);
+  });
+}
+
+function rendreResultat() {
+  const type = Object.keys(scores).reduce((a, b) => scores[a] >= scores[b] ? a : b);
+  const r = RESULTATS[type];
+  document.getElementById("ecran-quiz").style.display = "none";
+  const ecran = document.getElementById("ecran-resultat");
+  ecran.style.display = "block";
+  const titre = document.getElementById("res-titre");
+  titre.textContent = r.titre;
+  titre.style.color = r.couleur;
+  document.getElementById("res-desc").textContent = r.desc;
+  document.getElementById("res-devise").textContent = r.devise;
+  document.getElementById("res-jeux").textContent = r.jeux;
+  const blocLiens = document.getElementById("bloc-liens");
+  if (r.liens) {
+    document.getElementById("res-liens").innerHTML = r.liens;
+    blocLiens.style.display = "block";
+  } else {
+    blocLiens.style.display = "none";
+  }
+  const texte = r.partage + "\n\nEt vous, que fait votre boss de RPG le 1er janvier ? Faites le test →\n" + URL_QUIZ + "\n\n#RPG #BonneAnnee";
+  document.getElementById("btn-partage").href =
+    "https://twitter.com/intent/tweet?text=" + encodeURIComponent(texte);
+  window.scrollTo({ top: 0 });
+}
+
+document.getElementById("btn-refaire").addEventListener("click", () => {
+  etape = 0;
+  for (const k in scores) scores[k] = 0;
+  document.getElementById("ecran-resultat").style.display = "none";
+  document.getElementById("ecran-quiz").style.display = "block";
+  rendreQuestion();
+});
+
+rendreQuestion();
+</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>
